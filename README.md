@@ -36,6 +36,7 @@ Business Administration graduate (English-medium, AACSB accredited). 5 years of 
 ## Bağlantılar / Links
 
 - LinkedIn: [linkedin.com/in/recep-zengin](https://linkedin.com/in/recep-zengin)
+- Personal website: [Recep Zengin](https://recepzengin.is-a.dev)
 - Nascent (müzik / music): [Spotify](https://open.spotify.com/artist/5SQZso6L5cTawot4U4CA4b)
 
 <!--
